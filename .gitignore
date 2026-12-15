@@ -1,3 +1,4 @@
+.env
 db/
 ollama/models/
 .ipynb_checkpoints/

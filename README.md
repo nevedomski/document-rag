@@ -44,7 +44,7 @@ To run the Docker containers using Docker Compose, follow these steps:
 
 1. Make sure you have Docker Compose installed on your system in previous step.
 
-2. Add your Groq API key to .env file.
+2. Copy `.env.example` to `.env` and add your Groq API key to `.env`.
 
 3. Run the following command to start the Docker containers:
 
